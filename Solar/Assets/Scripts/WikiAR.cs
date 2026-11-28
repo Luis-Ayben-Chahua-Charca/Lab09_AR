@@ -38,6 +38,13 @@ public class WikiAR : MonoBehaviour
 
     void Start()
     {
+        // Si no se llenó Categorias en el Inspector, se usan los hijos directos del ImageTarget.
+        if (categorias == null || categorias.Length == 0)
+        {
+            categorias = new Transform[transform.childCount];
+            for (int i = 0; i < categorias.Length; i++) categorias[i] = transform.GetChild(i);
+        }
+
         if (datosWiki != null)
         {
             foreach (EntradaWiki e in JsonUtility.FromJson<ListaWiki>(datosWiki.text).entradas)
