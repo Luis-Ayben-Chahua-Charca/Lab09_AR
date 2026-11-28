@@ -1,0 +1,34 @@
+{
+  "entradas": [
+    {
+      "id": "unit_comunero_a_01",
+      "nombre": "Comunero",
+      "categoria": "Unidad",
+      "descripcion": "Base de todo el ejército rebelde. Cada comunero lleva el nombre de un pueblo real de la zona (Tungasuca, Tinta, Pomacanchi...).\nUnidad = comunero + equipamiento + montura + profesión.\nPV 10 · Ataque 3 · Defensa 1 · Movimiento 3 · Visión 2 · Rango 1.\nEl ataque base representa piedras, garrotes y armas improvisadas."
+    },
+    {
+      "id": "bld_chacra_01",
+      "nombre": "Chacra",
+      "categoria": "Edificio",
+      "descripcion": "Campo de cultivo (maíz, papa, quinua o trigo) en valle o pradera.\nUn comunero con taclla la trabaja en bucle: +8 de Comida cada 3 turnos.\nEl Agricultor rinde ×1,5. Alimentar al ejército cuesta brazos que no combaten."
+    },
+    {
+      "id": "bld_deposito_01",
+      "nombre": "Depósito",
+      "categoria": "Edificio",
+      "descripcion": "Almacén y despensa del asentamiento: galpón con costales y cajas.\nAquí, o a 1 casilla, las unidades se equipan y desequipan (1 cambio por turno)."
+    },
+    {
+      "id": "bld_herreria_01",
+      "nombre": "Herrería",
+      "categoria": "Edificio",
+      "descripcion": "Fragua con chimenea y yunque. Fabrica equipamiento: martillo, pico, hacha, lanza, mosquete...\nTiene 1 ranura y necesita un trabajador en la casilla. Un Artesano con martillo resta 1 turno."
+    },
+    {
+      "id": "bld_obraje_01",
+      "nombre": "Obraje",
+      "categoria": "Edificio",
+      "descripcion": "Taller textil colonial. Los obrajes fueron uno de los agravios que causaron la rebelión.\nEn el juego produce +3 de Textil cada 2 turnos y fabrica lazo, huaraca y equipo de explorador."
+    }
+  ]
+}
