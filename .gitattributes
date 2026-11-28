@@ -1,0 +1,8 @@
+* text=auto
+
+# Binarios
+*.fbx binary
+*.png binary
+*.jpg binary
+*.tgz binary
+*.unitypackage binary

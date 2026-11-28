@@ -1,0 +1,13 @@
+# Paquetes de Unity (el SDK de Vuforia pesa 138 MB y no es redistribuible;
+# SolarSystem.unitypackage ya está importado en Solar/Assets/Solar System)
+*.unitypackage
+
+# Enunciado del docente
+*.pdf
+
+# Archivos temporales de Office
+~$*
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
