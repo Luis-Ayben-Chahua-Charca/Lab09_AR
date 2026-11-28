@@ -51,3 +51,6 @@ Thumbs.db
 Assets/Resources/VuforiaConfiguration.asset
 Assets/Resources/VuforiaConfiguration.asset.meta
 QCAR/
+
+# Temporales del build de Android
+.utmp/
