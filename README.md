@@ -17,7 +17,7 @@ Extensión que integra la RA al videojuego propio *Tupac Amaru II 1780*. Al apun
 - **Previo / Siguiente** recorren los modelos de la categoría.
 - Un panel muestra la **ficha** de cada modelo: estadísticas, producción e historia.
 
-Incluye el **Comunero** con animación *idle* y cuatro edificios: Chacra, Depósito, Herrería y Obraje. Las fichas se leen de un JSON, así que se pueden agregar modelos sin tocar código.
+Incluye los líderes **Túpac Amaru II**, **Micaela Bastidas** y **Tomasa Tito Condemayta**, el **Comunero** con animación *idle* y cuatro edificios: Chacra, Depósito, Herrería y Obraje. Las fichas se leen de un JSON, así que se pueden agregar modelos sin tocar código.
 
 ## Instalar en el celular
 
