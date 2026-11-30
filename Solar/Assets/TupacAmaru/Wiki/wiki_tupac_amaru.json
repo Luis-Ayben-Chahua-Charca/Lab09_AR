@@ -1,6 +1,24 @@
 {
   "entradas": [
     {
+      "id": "unit_tupac_amaru",
+      "nombre": "Túpac Amaru II",
+      "categoria": "Líder",
+      "descripcion": "José Gabriel Condorcanqui, curaca de Surimana, Pampamarca y Tungasuca y arriero. Inició la rebelión en 1780 contra el reparto, la mita y las alcabalas.\nPV 12 · Ataque 4 · Defensa 2 · Movimiento 3 · Visión 3.\nA pie, Defensor acérrimo: +1 ataque y +1 defensa a las unidades a 1 casilla. A caballo, Líder carismático: +1 movimiento a las unidades a 2 casillas."
+    },
+    {
+      "id": "unit_micaela_bastidas",
+      "nombre": "Micaela Bastidas",
+      "categoria": "Líder",
+      "descripcion": "Jefa de la retaguardia rebelde: emitía edictos y salvoconductos, organizaba el reclutamiento y el abastecimiento. Es la voz de las cartas del juego.\nPV 10 · Ataque 2 · Defensa 1 · Movimiento 3 · Visión 3.\nUn modo a la vez (alcance 2): Maestra logística, de la recolección o de suministros."
+    },
+    {
+      "id": "unit_tomasa_tito",
+      "nombre": "Tomasa Tito Condemayta",
+      "categoria": "Líder",
+      "descripcion": "Cacica de Acos, con fuerza propia y correspondencia militar. Muestra que el liderazgo rebelde incluía mujeres con autoridad propia.\nPV 10 · Ataque 3 · Defensa 1 · Movimiento 5 · Visión 4.\nConvocar: en un pueblo neutral recluta 2 comuneros y lo vuelve aliado (recarga 3 turnos)."
+    },
+    {
       "id": "unit_comunero_a_01",
       "nombre": "Comunero",
       "categoria": "Unidad",
